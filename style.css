@@ -69,3 +69,9 @@ body { margin: 0; background: var(--sps-paper); color: var(--sps-ink); font-fami
 .sps-video-frame { overflow:hidden; max-width:1100px; margin:auto; border:1px solid #ded9c7; background:#10291f; box-shadow:0 18px 45px #243b2820; }
 .sps-video-frame video { display:block; width:100%; max-height:620px; background:#10291f; }
 @media(max-width:760px) { .sps-video { padding:70px 22px; } .sps-video-heading { display:block; } .sps-video-heading>p { margin-top:20px; } .sps-video-frame video { max-height:55vh; } }
+
+/* Final separate Sandeep contact actions */
+.sps-header-call,.sps-header-whatsapp{display:inline-block!important}
+.sps-contact-person-sandeep{grid-template-columns:1fr auto auto}
+.sps-contact-actions{display:flex;gap:8px}.sps-contact-actions a{padding:9px 11px;border:1px solid #d7b66b;color:#f4f1e4;text-decoration:none;font-size:9px;font-weight:700}.sps-contact-actions a:last-child{background:#d7b66b;color:#10291f}
+@media(max-width:760px){.sps-header-call,.sps-header-whatsapp{display:inline-block!important;font-size:9px!important;padding:8px 4px!important}.sps-header-whatsapp{margin-left:6px}.sps-nav-cta{display:inline-block!important}.sps-contact-person-sandeep{grid-template-columns:1fr auto}.sps-contact-actions{grid-column:1/-1;margin-top:10px}.sps-contact-actions a{flex:1;text-align:center}}
